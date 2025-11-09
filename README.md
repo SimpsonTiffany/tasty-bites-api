@@ -107,3 +107,10 @@ Start your development server:
 npm start
 ```
 Your API will be available at `http://localhost:3000`
+## 📄 Postman API Documentation
+
+## 📄 Postman API Documentation
+
+View the full API documentation here:  
+👉 [Tasty Bites API - Postman Documentation]https://simpsontiffany84-7034474.postman.co/workspace/tiffany-simpson's-Workspace~d8294d72-00cc-4018-853b-e6e56a0c3c10/collection/49917763-0a2b89e8-f799-4b52-b525-4cccb65cb718?action=share&creator=49917763
+
